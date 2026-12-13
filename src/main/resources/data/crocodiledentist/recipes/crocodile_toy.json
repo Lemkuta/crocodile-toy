@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "BSB",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lime_dye"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    }
+  },
+  "result": {
+    "item": "crocodiledentist:crocodile_toy",
+    "count": 1
+  }
+}

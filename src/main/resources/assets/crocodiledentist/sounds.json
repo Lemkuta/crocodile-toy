@@ -1,0 +1,101 @@
+{
+  "tooth_click": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:tooth_click",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.tooth_click"
+  },
+  "tooth_plastic": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:tooth_plastic",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.tooth_plastic"
+  },
+  "toy_mechanism": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:toy_mechanism",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.toy_mechanism"
+  },
+  "tooth_pop": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:tooth_pop",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.tooth_pop"
+  },
+  "mouth_open": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:mouth_open",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.mouth_open"
+  },
+  "mouth_close": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:mouth_close",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.mouth_close"
+  },
+  "croc_bite": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:croc_bite",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.croc_bite"
+  },
+  "scream": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:scream",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.scream"
+  },
+  "thunder": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:thunder",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.thunder"
+  },
+  "electric": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:electric",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.electric"
+  },
+  "round_start": {
+    "sounds": [
+      {
+        "name": "crocodiledentist:round_start",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.crocodiledentist.round_start"
+  }
+}
